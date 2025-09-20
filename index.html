@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8">
+  <title>Fun animals </title>
+  <link rel="stylesheet" href="./style.css">
+
+</head>
+<body>
+<!-- partial:index.partial.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Funny Animal</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app" class="app">
+    <!-- HEADER -->
+    <header class="topbar">
+      <h1 class="brand">MY FUNNY ANIMAL</h1>
+      <div class="top-actions">
+        <a id="moreBtn" class="btn btn-ghost small" target="_blank" rel="noopener">MORE MATERIALS</a>
+        <button id="guideBtn" class="btn btn-ghost small">TEACHER’S GUIDE</button>
+      </div>
+    </header>
+
+    <!-- BACKGROUND -->
+    <div class="bg-animals" id="bgAnimals"></div>
+
+    <!-- MAIN MENU -->
+    <main id="screenMenu" class="screen clean-zone" aria-hidden="false">
+      <div class="menu-cards">
+        <button class="mode-card" data-mode="speaking">
+          <div class="mode-title">SPEAKING QUESTIONS</div>
+          <div class="mode-sub">(short, fun prompts for quick answers)</div>
+        </button>
+        <button class="mode-card" data-mode="creative">
+          <div class="mode-title">CREATIVE / ACTION</div>
+          <div class="mode-sub">(think, draw, act, or write 1–2 sentences)</div>
+        </button>
+        <button class="mode-card" data-mode="rather">
+          <div class="mode-title">WOULD YOU RATHER…?</div>
+          <div class="mode-sub">(choose one and explain why)</div>
+        </button>
+      </div>
+    </main>
+
+    <!-- GAME -->
+    <main id="screenGame" class="screen clean-zone" aria-hidden="true" hidden>
+      <div class="stage">
+        <div class="image-row">
+          <div class="timer-box" id="timerBox" title="Tap to start/stop">00</div>
+
+          <div class="image-wrap">
+            <button class="btn btn-primary big" id="spinPic">SPIN THE PICTURE</button>
+            <div class="img-area">
+              <img id="animalImg" alt="animal" />
+              <div class="burst" id="burst"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="question-wrap">
+          <div class="question fade" id="questionBox">—</div>
+        </div>
+
+        <div class="q-buttons">
+          <button class="btn btn-primary" id="spinQ">SPIN THE QUESTION</button>
+          <button class="btn btn-primary" id="shuffleAll">SHUFFLE ALL</button>
+          <button class="btn btn-ghost" id="timerBtn">⏱ Start Timer</button>
+        </div>
+
+        <div class="underbar">
+          <button class="btn btn-ghost" id="backToMenu">← BACK</button>
+          <div class="mode-chip" id="modeChip">MODE</div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer">Alma English © 2025</footer>
+  </div>
+
+  <!-- GUIDE MODAL -->
+  <div class="modal" id="guideModal" aria-hidden="true">
+    <div class="modal-card">
+      <button class="close" id="closeGuide">✕</button>
+      <h2>Teacher’s Guide</h2>
+      <p><strong>Goal:</strong> playful speaking practice for Kindergarten / Grade 1.</p>
+      <ul>
+        <li>Choose a mode on the main menu.</li>
+        <li>Spin the Picture → random animal.</li>
+        <li>Spin the Question → new prompt (auto-fit text).</li>
+        <li>Shuffle All → both change at once.</li>
+        <li><strong>Timer:</strong> 60s countdown. Tap the square or button to start/stop.</li>
+        <li>No repeats: avoids last 3 images & questions.</li>
+      </ul>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+<!-- partial -->
+  <script  src="./script.js"></script>
+
+</body>
+</html>
